@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Riya 🎂</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+overflow:hidden;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:linear-gradient(-45deg,
+#ff4e8a,
+#ff9a9e,
+#fad0c4,
+#fbc2eb,
+#a18cd1);
+
+background-size:400% 400%;
+animation:bgMove 12s infinite alternate;
+}
+
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+100%{background-position:100% 50%;}
+}
+
+
+
+.card{
+
+width:90%;
+max-width:420px;
+
+padding:35px;
+
+text-align:center;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 0 35px white;
+
+animation:fade 2s;
+
+z-index:10;
+
+}
+
+
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:scale(.8);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+
+
+h1{
+
+font-size:42px;
+color:white;
+
+text-shadow:0 0 15px gold;
+
+}
+
+
+
+h2{
+
+font-size:30px;
+color:white;
+
+margin:15px;
+
+}
+
+
+
+p{
+
+color:white;
+font-size:18px;
+line-height:1.8;
+
+}
+
+
+
+.cake{
+
+font-size:80px;
+
+animation:bounce 2s infinite;
+
+}
+
+
+
+@keyframes bounce{
+
+50%{
+transform:translateY(-15px);
+}
+
+}
+
+
+
+button{
+
+margin-top:25px;
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:40px;
+
+background:gold;
+
+font-size:18px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+}
+
+
+
+
+/* LETTER PAGE */
+
+.letter{
+
+position:fixed;
+
+top:100%;
+
+left:0;
+
+width:100%;
+
+height:100vh;
+
+background:
+linear-gradient(
+135deg,
+#ff758c,
+#ff7eb3,
+#8e2de2
+);
+
+z-index:20;
+
+padding:30px;
+
+overflow-y:auto;
+
+transition:1s;
+
+}
+
+
+
+.letter.show{
+
+top:0;
+
+}
+
+
+
+.letter-box{
+
+max-width:700px;
+
+margin:40px auto;
+
+background:rgba(255,255,255,.15);
+
+padding:35px;
+
+border-radius:25px;
+
+backdrop-filter:blur(15px);
+
+color:white;
+
+box-shadow:0 0 40px rgba(255,255,255,.5);
+
+animation:slide 2s;
+
+}
+
+
+
+@keyframes slide{
+
+from{
+
+transform:translateY(100px);
+
+opacity:0;
+
+}
+
+to{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+}
+
+
+
+.letter h1{
+
+font-size:35px;
+
+text-align:center;
+
+margin-bottom:25px;
+
+}
+
+
+
+.letter p{
+
+font-size:19px;
+
+line-height:2;
+
+}
+
+
+
+.close{
+
+display:block;
+
+margin:30px auto;
+
+background:white;
+
+color:#ff4081;
+
+}
+
+
+
+
+/* BALLOONS */
+
+
+.balloon{
+
+position:absolute;
+
+bottom:-150px;
+
+font-size:60px;
+
+animation:float linear infinite;
+
+}
+
+
+@keyframes float{
+
+from{
+transform:translateY(0);
+}
+
+to{
+transform:translateY(-130vh);
+}
+
+}
+
+
+
+
+/* HEARTS */
+
+
+.heart{
+
+position:absolute;
+
+color:#ff4081;
+
+animation:heartFloat linear infinite;
+
+}
+
+
+
+@keyframes heartFloat{
+
+from{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+to{
+
+transform:translateY(-120vh);
+
+opacity:0;
+
+}
+
+}
+
+
+
+
+/* CONFETTI */
+
+.confetti{
+
+position:absolute;
+
+width:10px;
+
+height:14px;
+
+animation:fall linear infinite;
+
+}
+
+
+
+@keyframes fall{
+
+from{
+
+transform:translateY(-10vh) rotate(0);
+
+}
+
+to{
+
+transform:translateY(120vh) rotate(720deg);
+
+}
+
+}
+
+
+
+
+@media(max-width:600px){
+
+
+h1{
+font-size:34px;
+}
+
+h2{
+font-size:25px;
+}
+
+.card{
+padding:25px;
+}
+
+.letter-box{
+
+padding:20px;
+
+}
+
+.letter p{
+
+font-size:16px;
+
+}
+
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+
+<div class="card">
+
+
+<div class="cake">🎂</div>
+
+
+<h1>Happy Birthday</h1>
+
+
+<h2>🌸 Riya 🌸</h2>
+
+
+<p>
+
+May your birthday be filled with endless happiness,
+beautiful memories,
+lots of smiles,
+and all your dreams come true.
+
+<br><br>
+
+✨ Stay blessed,
+keep smiling,
+and shine brighter every day! ✨
+
+</p>
+
+
+<button onclick="openLetter()">
+💌 Open My Letter
+</button>
+
+
+</div>
+
+
+
+
+
+<!-- LETTER SLIDE -->
+
+
+<div class="letter" id="letter">
+
+
+<div class="letter-box">
+
+
+<h1>
+From 6th July to Today... ❤️
+</h1>
+
+
+<p>
+
+
+We met on <b>6th July</b>, and somehow, in just a few weeks, everything changed. It feels amazing how two strangers could become so close in such a short time. Every conversation, every smile, every laugh, and every moment we shared made our bond stronger.
+
+
+<br><br>
+
+
+Today is <b>30th July</b>, and looking back, these days have become some of the most beautiful memories of my life. Time may have been short, but the connection we built feels much deeper than words can explain.
+
+
+<br><br>
+
+
+On your birthday, I just want to thank you for coming into my life. You brought happiness, warmth, and countless reasons to smile. I truly hope this special day brings you as much joy as you've brought into my world.
+
+
+<br><br>
+
+
+No matter where life takes us, I'll always cherish the journey that began on <b>6th July</b>. Here's to many more beautiful memories, endless laughter, and a bond that continues to grow stronger every single day.
+
+
+<br><br>
+
+
+<b>
+Happy Birthday, Riya! 🎂❤️
+</b>
+
+
+<br><br>
+
+
+May your smile always shine as brightly as it does today, and may all your dreams come true. ✨🌹
+
+
+</p>
+
+
+<button class="close" onclick="closeLetter()">
+❤️ Back
+</button>
+
+
+</div>
+
+</div>
+
+
+
+
+
+<script>
+
+
+function openLetter(){
+
+document.getElementById("letter").classList.add("show");
+
+}
+
+
+
+function closeLetter(){
+
+document.getElementById("letter").classList.remove("show");
+
+}
+
+
+
+
+// balloons
+
+for(let i=0;i<20;i++){
+
+let b=document.createElement("div");
+
+b.className="balloon";
+
+b.innerHTML="🎈";
+
+b.style.left=Math.random()*100+"vw";
+
+b.style.animationDuration=(8+Math.random()*6)+"s";
+
+document.body.appendChild(b);
+
+}
+
+
+
+
+// hearts
+
+for(let i=0;i<40;i++){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="💖";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.fontSize=(15+Math.random()*25)+"px";
+
+h.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(h);
+
+}
+
+
+
+
+
+// confetti
+
+function confetti(){
+
+for(let i=0;i<200;i++){
+
+let c=document.createElement("div");
+
+c.className="confetti";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.background=
+"hsl("+Math.random()*360+",100%,50%)";
+
+c.style.animationDuration=
+(3+Math.random()*5)+"s";
+
+
+document.body.appendChild(c);
+
+
+setTimeout(()=>{
+
+c.remove();
+
+},7000);
+
+
+}
+
+}
+
+
+confetti();
+
+
+</script>
+
+
+</body>
+
+</html>
